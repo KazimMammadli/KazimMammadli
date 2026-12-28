@@ -1,4 +1,4 @@
-I build and evaluate language and document models, mostly for Azerbaijani. I am an AI Engineer at the National Artificial Intelligence Center in Baku and a final-year Process Automation Engineering student at Baku Higher Oil School.
+I build and evaluate language and document models, mostly for Azerbaijani. I am a Junior AI Engineer at the National Artificial Intelligence Center in Baku and a final-year Process Automation Engineering student at Baku Higher Oil School.
 
 My focus is evaluation. I check test data for leakage, report confidence intervals and document the limitations in each repository.
 
