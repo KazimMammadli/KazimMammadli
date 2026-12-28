@@ -39,9 +39,15 @@ My focus is evaluation. I check test data for leakage, report confidence interva
   Recognises Azerbaijani banknotes for visually impaired people. My part: the augmentation study, the INT8 model pipeline and the ESP32-S3 firmware.<br>
   *Augmentation raised YOLO11m mAP@0.50 from 96.1% to 99.3%.*
 
-## Conference paper
+## Conference papers
 
-**K. Mammadli**, P. Gulubayli, A. Asgarov, R. Ahmadov, R. Mutalibov. *Autonomous Mission Planning via Decentralized Reinforcement Learning for Resilient Spacecraft Operations.* Interactive presentation, 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye. [IAF record](https://iafastro.directory/iac/paper/id/114003/summary/)
+Interactive presentations at the 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye:
+
+- **K. Mammadli**, P. Gulubayli, A. Asgarov, R. Ahmadov, R. Mutalibov. [*Autonomous Mission Planning via Decentralized Reinforcement Learning for Resilient Spacecraft Operations*](https://iafastro.directory/iac/paper/id/114003/summary/). Space Operations Symposium.
+
+- R. Ahmadov, **K. Mammadli**, P. Gulubayli, A. Asgarov, R. Mutalibov, F. Azimova. [*Synergistic Multi-modal Deep Learning Frameworks for High-Fidelity Climate Monitoring and Environmental Anomaly Detection*](https://iafastro.directory/iac/paper/id/113994/summary/). Earth Observation Symposium.
+
+- R. Ahmadov, N. Javadzade, F. Azimova, S. Aghayev, **K. Mammadli**, P. Gulubayli, R. Mutalibov. [*Real-Time Post-Disaster Damage Assessment using On-Board Edge Computing and Synthetic Aperture Radar (SAR) Segmentation*](https://iafastro.directory/iac/paper/id/108443/summary/). Space Exploration Symposium.
 
 ## Award
 
