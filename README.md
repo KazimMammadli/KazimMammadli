@@ -16,7 +16,7 @@ My focus is evaluation. I check test data for leakage, report confidence interva
 ## Selected work
 
 - [**azerbaijani-pii**](https://github.com/KazimMammadli/azerbaijani-pii)<br>
-  Finds and masks personal data in Azerbaijani text with a fine-tuned mDeBERTa and a rule layer.<br>
+  Finds and masks personal data in Azerbaijani text with a fine-tuned mDeBERTa and a rule layer. With a [live demo](https://huggingface.co/spaces/kazimammad/azerbaijani-pii).<br>
   *1.95% of 6,009 personal-data items left visible (95% CI 1.50–2.43%), F1 0.933, on 1,044 unseen texts.*
 
 - [**docangle**](https://github.com/KazimMammadli/docangle)<br>
