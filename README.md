@@ -43,11 +43,11 @@ My focus is evaluation. I check test data for leakage, report confidence interva
 
 Interactive presentations at the 77th International Astronautical Congress (IAC 2026), Antalya, Türkiye:
 
-- **K. Mammadli**, P. Gulubayli, A. Asgarov, R. Ahmadov, R. Mutalibov. [*Autonomous Mission Planning via Decentralized Reinforcement Learning for Resilient Spacecraft Operations*](https://iafastro.directory/iac/paper/id/114003/summary/). Space Operations Symposium.
+- [*Autonomous Mission Planning via Decentralized Reinforcement Learning for Resilient Spacecraft Operations*](https://iafastro.directory/iac/paper/id/114003/summary/). Space Operations Symposium. Main author.
 
-- R. Ahmadov, **K. Mammadli**, P. Gulubayli, A. Asgarov, R. Mutalibov, F. Azimova. [*Synergistic Multi-modal Deep Learning Frameworks for High-Fidelity Climate Monitoring and Environmental Anomaly Detection*](https://iafastro.directory/iac/paper/id/113994/summary/). Earth Observation Symposium.
+- [*Synergistic Multi-modal Deep Learning Frameworks for High-Fidelity Climate Monitoring and Environmental Anomaly Detection*](https://iafastro.directory/iac/paper/id/113994/summary/). Earth Observation Symposium. Co-author.
 
-- R. Ahmadov, N. Javadzade, F. Azimova, S. Aghayev, **K. Mammadli**, P. Gulubayli, R. Mutalibov. [*Real-Time Post-Disaster Damage Assessment using On-Board Edge Computing and Synthetic Aperture Radar (SAR) Segmentation*](https://iafastro.directory/iac/paper/id/108443/summary/). Space Exploration Symposium.
+- [*Real-Time Post-Disaster Damage Assessment using On-Board Edge Computing and Synthetic Aperture Radar (SAR) Segmentation*](https://iafastro.directory/iac/paper/id/108443/summary/). Space Exploration Symposium. Co-author.
 
 ## Award
 
